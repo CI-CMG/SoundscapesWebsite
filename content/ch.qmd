@@ -167,27 +167,15 @@ display(HTML(standardTextDict["CH diel fish fc"]))
 ```
 
 
-<!-- ### When do humpback whales contribute to the soundscape? -->
-<!-- ```{python} -->
-<!-- #| echo: false -->
-<!-- #display(HTML(standardTextDict["Fish Chorus"])) -->
 
-<!-- display(HTML(gf.makeImage("NRS13_daily_humpback_song.png", "humpback nrs13", altText= ""))) -->
+### When do humpback whales contribute to the soundscape?
+```{python}
+#| echo: false
+display(HTML(standardTextDict["humpback-whales-CH"]))
 
-<!-- # display(HTML(gf.makeImage("CH01_Box.png", "Seasonal Fish Choruses", altText= "Boxplots of presence of boccacio rockfish and plainfin midshipman chorusing by week in the Chumash Heritage National Marine Sanctuary, from June 2022 to November 2023. Fish vocalize here seasonally, between July and October."))) -->
-<!-- # display(HTML(standardTextDict["fish boxplot fc"])) -->
-<!-- # display(HTML(standardTextDict["spacer"])) -->
+display(HTML(gf.makeImage("plot_CHNMSHumpbackWhaleDetections.jpg", "humpback nrs13", 900, altText= "")))
 
-<!-- # display(HTML(gf.makeImage("CH01_FinalRosePlotV2.png", "Daily Fish Choruses", altText= "Rose plots (24 hour clock) of hourly proportion of fish chorusing detected for five fish species in the Chumash Heritage National Marine Sanctuary."))) -->
-<!-- # display(HTML(standardTextDict["CH diel fish fc"])) -->
-<!-- ``` -->
+display(HTML(standardTextDict["CH humpback fc"]))
 
-<!-- ### When do whales contribute to the soundscape, indicating their presence nearby? -->
-<!-- ```{python} -->
-<!-- #| echo: false -->
-<!-- display(HTML("Coming soon!")) -->
-
-<!-- #display(HTML(standardTextDict["whales"])) -->
-<!-- #display(HTML(gf.embedMapViewer("https://apps-nefsc.fisheries.noaa.gov/pacm/#/narw"))) -->
-<!-- ``` -->
+```
 :::
