@@ -271,10 +271,10 @@ def makePlotlyButtonsWithLabels(uniqueIDs, buttonLabels, generalFormat, identifi
     """
     
     info_button = f'''
-        <button style="padding: 10px; color: black; margin: 10px; background-color: white; width: 275px; height:  display: block;" onclick="document.getElementById(&#52;infoModal&#52;).showModal()">How to interact with this graphic</button>
-            <dialog id="infoModal">
+        <button style="padding: 10px; color: black; margin: 10px; background-color: white; width: 275px; height:  display: block;" onclick="document.getElementById('howToModal').showModal()">How to interact with this graphic</button>
+            <dialog id="howToModal">
                 <p>{plotlyExplanation}</p>
-                <button style="padding: 10px; color: black; margin: 4px 0; background-color: white; width: 100px; display: block;" onclick="document.getElementById(&#52;infoModal&#52;).close()">
+                <button style="padding: 10px; color: black; margin: 4px 0; background-color: white; width: 100px; display: block;" onclick="document.getElementById('howToModal').close()">
                     Close
                 </button>
             </dialog>
